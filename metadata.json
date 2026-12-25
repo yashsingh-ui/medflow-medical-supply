@@ -1,0 +1,7 @@
+{
+  "name": "MedFlow - Professional Medical Supply Management",
+  "description": "A comprehensive medical supply management system for 4th-year medical students, featuring inventory tracking, intelligent procurement assistance, and a seamless shopping experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
